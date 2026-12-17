@@ -52,6 +52,8 @@ Winc 默认的 `files.exclude` 不含 Unity 缓存目录，编译和资源导入
 
 注意：Winc 的 LSP「查找引用 / 用法」会遵循 `files.exclude`（「跳转定义」不受影响）。因此默认排除 `Library/` 会使 `Library/PackageCache` 中的引用不出现在查找引用结果中。如果你需要检索包缓存内的引用，可在 External Tools 关闭该开关，并手动从 `.winc/config.json` 移除 `"Library/"`。
 
+Winc 0.3.601 已知行为：通过命令行冷启动 Winc（例如从 Unity 首次启动）、重启恢复上次目录，或外部程序写入 `.winc/config.json` 时，Winc 不会自动重新加载 `files.exclude`。若侧栏仍显示 `Library/`、`Temp/` 或 `*.meta`，在 Winc 中打开 `.winc/config.json` 并按一次 `Ctrl+S`（或在 Winc 内重新打开该目录）即可立即生效。
+
 ### 外部 C# LSP 与能力边界说明
 
 - Winc 内置 C# 与着色器语法高亮及轻量词法跳转，但未内置 C# LSP 服务器，也无内置 DAP 调试器（断点附加调试 Unity 需配合 Visual Studio 或 Rider）。

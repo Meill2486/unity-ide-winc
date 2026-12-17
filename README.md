@@ -52,6 +52,8 @@ Winc's default `files.exclude` does not hide Unity cache folders, so heavy compi
 
 Note: Winc applies `files.exclude` to LSP Find References / Usages (while keeping Go to Definition intact). Because `Library/` is excluded by default, references inside `Library/PackageCache` are filtered out of Find References results. If you need package-cache references, disable the sync toggle in External Tools and remove `"Library/"` from `.winc/config.json`.
 
+Known Winc 0.3.601 behavior: When Winc cold-starts from the command line (such as launching from Unity), restores a previously opened folder, or observes an external write to `.winc/config.json`, Winc does not immediately reload `files.exclude` for the file tree. If excluded folders (`Library/`, `Temp/`, etc.) or `*.meta` files are still visible, open `.winc/config.json` in Winc and press `Ctrl+S` (or reopen the folder inside Winc) to trigger a reload.
+
 ### External C# LSP and Known Boundaries
 
 - Winc provides built-in syntax highlighting and lightweight symbol navigation for C# and shaders, but does not ship a built-in C# LSP server or DAP debugger (attaching breakpoints to Unity requires Visual Studio or Rider).
