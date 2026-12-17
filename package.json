@@ -1,0 +1,28 @@
+{
+  "name": "com.meill2486.ide.winc",
+  "displayName": "Winc Editor",
+  "description": "Winc Editor Integration For Unity",
+  "version": "0.1.0",
+  "unity": "2021.3",
+  "dependencies": {
+    "com.unity.ide.visualstudio": "2.0.25"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Meill2486",
+    "url": "https://github.com/Meill2486"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Meill2486/unity-ide-winc.git"
+  },
+  "documentationUrl": "https://github.com/Meill2486/unity-ide-winc#readme",
+  "changelogUrl": "https://github.com/Meill2486/unity-ide-winc/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/Meill2486/unity-ide-winc/blob/main/LICENSE",
+  "keywords": [
+    "unity",
+    "winc",
+    "ide",
+    "external-editor"
+  ]
+}
